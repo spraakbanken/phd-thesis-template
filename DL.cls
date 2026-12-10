@@ -233,7 +233,7 @@
   {\sf\normalsize%
     \@pubname\ \@DL\par
     ISBN \@ISBN\ (PRINT)\par
-    \hphantom{ISBN} \@ISBN\ (ONLINE)\par
+    \hphantom{ISBN} \@ISBNd\ (ONLINE)\par
     ISSN \@ISSN\par
     E-publication $<$\@BookURL$>$ \par
     \vskip\baselineskip
